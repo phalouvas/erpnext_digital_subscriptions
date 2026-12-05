@@ -12,6 +12,7 @@ add_to_apps_screen = [
     {
     	"name": "digital_subscriptions",
 		"title": "Digital Subscriptions",
+		"has_permission": "digital_subscriptions.portal.has_app_permission",
  	}
 ]
 

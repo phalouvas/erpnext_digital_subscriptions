@@ -1,4 +1,4 @@
-__version__ = '16.2.1'
+__version__ = '16.2.2'
 
 import frappe
 import frappe.core.doctype.user.user as frappe_user
@@ -214,3 +214,8 @@ try:
     )
 except ImportError:
     pass
+
+
+from digital_subscriptions.portal import patch_portal_home
+
+patch_portal_home()
